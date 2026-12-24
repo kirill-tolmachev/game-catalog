@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <title>Dysleixc Games</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="A vending machine full of small free games. Pick one and play in the browser.">
+<meta name="description" content="Vending machines full of small free games. Pick one and play in the browser.">
 <meta name="theme-color" content="#ee4027">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://games.dysleixc.dev/">
 <meta property="og:title" content="Dysleixc Games">
-<meta property="og:description" content="A vending machine full of small free games. Pick one and play in the browser.">
+<meta property="og:description" content="Vending machines full of small free games. Pick one and play in the browser.">
 <meta property="og:image" content="https://games.dysleixc.dev/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://games.dysleixc.dev/">
@@ -22,6 +22,7 @@
 <h1 class="sr">Dysleixc Games</h1>
 <canvas aria-hidden="true"></canvas>
 <nav class="hits" aria-label="Games"></nav>
+<nav class="row" aria-label="Machines" hidden><button class="prev" type="button" aria-label="Machine to the left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><div class="dots"></div><button class="next" type="button" aria-label="Machine to the right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></nav>
 <main class="plain-list">
 <a href="https://jamroll.game.dysleixc.dev/"><img src="clips/jam-roll.webp" width="720" height="640" alt="" loading="lazy"><strong>Jam Roll</strong>Steer a hamster on a rainbow drum and roll everything flat.</a>
 <a href="https://gumption.game.dysleixc.dev/"><img src="clips/gumption.webp" width="720" height="640" alt="" loading="lazy"><strong>Gumption</strong>Fly a chewed piece of gum through one world of cut paper after another.</a>
@@ -29,7 +30,17 @@
 <a href="https://domino.game.dysleixc.dev/"><img src="clips/domino-big-bang.webp" width="720" height="640" alt="" loading="lazy"><strong>Domino Big Bang</strong>Grow every domino bigger than the last, from a crumb to the universe.</a>
 <a href="https://sunrise.game.dysleixc.dev/"><img src="clips/tiny-sunrise.webp" width="720" height="640" alt="" loading="lazy"><strong>Tiny Sunrise</strong>You are a very small sun under a mountain of ice. Melt your way out.</a>
 <a href="https://stitch.game.dysleixc.dev/"><img src="clips/stitch-em-up.webp" width="720" height="640" alt="" loading="lazy"><strong>Stitch 'Em Up</strong>Draw a loop of thread around the fluffballs and pull it tight.</a>
-<noscript><style>html,body{overflow:auto;height:auto}canvas,.mute,.hits{display:none!important}.plain-list{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:28px;padding:28px}</style></noscript>
+<a href="/no-hats-tonight/"><img src="clips/no-hats-tonight.webp" width="720" height="640" alt="" loading="lazy"><strong>No Hats Tonight</strong>You are the bouncer of a monster disco, and the rules change every ten seconds.</a>
+<a href="/flip-flop-flip/"><img src="clips/flip-flop-flip.webp" width="720" height="640" alt="" loading="lazy"><strong>Flip Flop Flip</strong>Hold to spin, let go to land flat, and bounce one flip-flop from the beach to the moon.</a>
+<a href="/moth-math/"><img src="clips/moth-math.webp" width="720" height="640" alt="" loading="lazy"><strong>Moth Math</strong>You are the lantern. Lead a dozen moths through the night and come out with ten thousand.</a>
+<a href="/you-break-it/"><img src="clips/you-break-it.webp" width="720" height="640" alt="" loading="lazy"><strong>You Break It</strong>You are the bull. This is the china shop. Everything has a price tag.</a>
+<a href="/soft-swerve/"><img src="clips/soft-swerve.webp" width="720" height="640" alt="" loading="lazy"><strong>Soft Swerve</strong>Drift an ice cream truck round its customers and pipe them cones as tall as houses.</a>
+<a href="/load-rage/"><img src="clips/load-rage.webp" width="720" height="640" alt="" loading="lazy"><strong>Load Rage</strong>Drop socks into a washing machine that never stops turning, and never likes it.</a>
+<a href="/zip-it/"><img src="clips/zip-it.webp" width="720" height="640" alt="" loading="lazy"><strong>Zip It</strong>You are the zip: swallow socks, cats and golden pants, and stay away from the scissors.</a>
+<a href="/wrecking-shell/"><img src="clips/wrecking-shell.webp" width="720" height="640" alt="" loading="lazy"><strong>Wrecking Shell</strong>A snail takes off its shell, ties it to a slime rope and swings it at four hundred bugs.</a>
+<a href="/hole-lotta-mole/"><img src="clips/hole-lotta-mole.webp" width="720" height="640" alt="" loading="lazy"><strong>Hole Lotta Mole</strong>Dig for your life: real sand, real floods, real lava, and a very angry lawnmower.</a>
+<a href="/fair-share/"><img src="clips/fair-share.webp" width="720" height="640" alt="" loading="lazy"><strong>Fair Share</strong>One swipe cuts anything exactly in half, and two greedy siblings weigh your work.</a>
+<noscript><style>html,body{overflow:auto;height:auto}canvas,.mute,.row,.hits{display:none!important}.plain-list{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:28px;padding:28px}</style></noscript>
 </main>
 <section class="panel" hidden aria-live="polite">
   <div class="grab" aria-hidden="true"></div>
